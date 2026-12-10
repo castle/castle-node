@@ -78,5 +78,10 @@
   "dependencies": {
     "pino": "^9.14.0",
     "pino-pretty": "^13.1.3"
+  },
+  "overrides": {
+    "tsup": {
+      "esbuild": "0.28.1"
+    }
   }
 }
