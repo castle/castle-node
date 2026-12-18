@@ -81,22 +81,18 @@
   },
   "overrides": {
     "@jest/reporters": {
-      "glob": "^14.0.6",
-      "test-exclude": {
-        "glob": "^7.1.4"
-      }
+      "glob": "^14.0.6"
     },
     "jest-config": {
-      "glob": "^14.0.6",
-      "test-exclude": {
-        "glob": "^7.1.4"
-      }
+      "glob": "^14.0.6"
     },
     "jest-runtime": {
+      "glob": "^14.0.6"
+    },
+    "test-exclude": {
+      ".": "8.0.0",
       "glob": "^14.0.6",
-      "test-exclude": {
-        "glob": "^7.1.4"
-      }
+      "minimatch": "^11.0.8"
     },
     "tsup": {
       "esbuild": "0.28.1"
